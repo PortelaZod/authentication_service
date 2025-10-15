@@ -1,0 +1,12 @@
+services:
+  postgresql:
+    container_name: "authentication_docker_containers"
+    image: postgres
+    ports:
+      - 5432:5432
+    expose:
+      - 5432
+    environment:
+      POSTGRES_USER: mrzod
+      POSTGRES_PASSWORD: 1212
+      POSTGRES_DB: authentication
